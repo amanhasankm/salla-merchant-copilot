@@ -1,0 +1,33 @@
+services:
+  - type: web
+    name: salla-merchant-copilot-api
+    runtime: python
+    rootDir: backend
+
+    buildCommand: pip install -r requirements.txt
+
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.13.0
+
+      - key: FRONTEND_URL
+        sync: false
+
+      - key: SALLA_CLIENT_ID
+        sync: false
+
+      - key: SALLA_CLIENT_SECRET
+        sync: false
+
+      - key: SALLA_REDIRECT_URI
+        sync: false
+
+      - key: SALLA_SCOPES
+        sync: false
+
+    disk:
+      name: salla-data
+      mountPath: /opt/render/project/src/backend
+      sizeGB: 1
