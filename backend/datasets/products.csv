@@ -1,0 +1,101 @@
+product_id,name,category,price,cost,current_stock
+1,Wireless Earbuds 1,Electronics,330.53,118.58,160
+2,Wireless Earbuds 2,Electronics,145.1,57.87,72
+3,Wireless Earbuds 3,Electronics,348.05,230.5,64
+4,Wireless Earbuds 4,Electronics,307.53,111.06,67
+5,Bluetooth Speaker 1,Electronics,132.76,69.95,33
+6,Bluetooth Speaker 2,Electronics,293.79,176.45,379
+7,Bluetooth Speaker 3,Electronics,286.12,122.22,321
+8,Bluetooth Speaker 4,Electronics,160.75,105.17,408
+9,Smart Watch 1,Electronics,408.74,242.93,194
+10,Smart Watch 2,Electronics,160.6,68.31,410
+11,Smart Watch 3,Electronics,188.2,71.98,69
+12,Smart Watch 4,Electronics,198.72,93.47,155
+13,Power Bank 1,Electronics,409.35,247.82,294
+14,Power Bank 2,Electronics,88.67,59.66,60
+15,Power Bank 3,Electronics,289.46,185.34,336
+16,Power Bank 4,Electronics,446.16,212.63,118
+17,Phone Stand 1,Electronics,361.15,132.19,136
+18,Phone Stand 2,Electronics,393.34,273.3,457
+19,Phone Stand 3,Electronics,139.41,53.72,162
+20,Phone Stand 4,Electronics,243.1,156.06,103
+21,Abaya 1,Fashion,203.99,86.35,156
+22,Abaya 2,Fashion,359.86,212.04,56
+23,Abaya 3,Fashion,316.29,129.65,393
+24,Abaya 4,Fashion,145.06,74.24,158
+25,Cotton Shirt 1,Fashion,495.08,284.18,305
+26,Cotton Shirt 2,Fashion,133.22,61.75,413
+27,Cotton Shirt 3,Fashion,394.72,169.8,36
+28,Cotton Shirt 4,Fashion,408.37,200.27,53
+29,Premium Hoodie 1,Fashion,129.16,87.83,468
+30,Premium Hoodie 2,Fashion,367.42,155.94,275
+31,Premium Hoodie 3,Fashion,215.95,144.71,254
+32,Premium Hoodie 4,Fashion,97.15,38.75,401
+33,Leather Bag 1,Fashion,293.84,129.87,319
+34,Leather Bag 2,Fashion,231.36,128.23,205
+35,Leather Bag 3,Fashion,133.08,93.04,280
+36,Leather Bag 4,Fashion,261.95,160.97,460
+37,Running Shoes 1,Fashion,81.54,46.45,425
+38,Running Shoes 2,Fashion,349.83,195.47,217
+39,Running Shoes 3,Fashion,209.36,146.27,290
+40,Running Shoes 4,Fashion,148.16,80.54,25
+41,Face Serum 1,Beauty,349.73,136.43,473
+42,Face Serum 2,Beauty,282.38,125.2,348
+43,Face Serum 3,Beauty,189.88,85.96,100
+44,Face Serum 4,Beauty,243.25,166.34,468
+45,Moisturizer 1,Beauty,368.25,254.15,410
+46,Moisturizer 2,Beauty,113.97,76.29,465
+47,Moisturizer 3,Beauty,323.89,208.77,279
+48,Moisturizer 4,Beauty,316.22,127.59,410
+49,Perfume 1,Beauty,105.93,72.43,492
+50,Perfume 2,Beauty,279.27,97.8,185
+51,Perfume 3,Beauty,259.64,101.04,205
+52,Perfume 4,Beauty,443.0,284.0,177
+53,Hair Oil 1,Beauty,142.54,61.91,310
+54,Hair Oil 2,Beauty,475.07,180.52,268
+55,Hair Oil 3,Beauty,413.53,286.28,292
+56,Hair Oil 4,Beauty,389.94,154.0,263
+57,Sunscreen 1,Beauty,475.02,193.71,290
+58,Sunscreen 2,Beauty,440.04,219.18,128
+59,Sunscreen 3,Beauty,466.59,286.65,373
+60,Sunscreen 4,Beauty,124.54,57.18,363
+61,Coffee Maker 1,Home,335.44,168.84,284
+62,Coffee Maker 2,Home,242.2,105.78,52
+63,Coffee Maker 3,Home,188.9,105.01,137
+64,Coffee Maker 4,Home,306.57,108.07,382
+65,Table Lamp 1,Home,326.62,140.49,483
+66,Table Lamp 2,Home,44.76,20.84,283
+67,Table Lamp 3,Home,141.86,82.87,129
+68,Table Lamp 4,Home,283.44,170.96,471
+69,Storage Box 1,Home,298.39,153.8,421
+70,Storage Box 2,Home,252.3,124.25,68
+71,Storage Box 3,Home,75.56,37.85,236
+72,Storage Box 4,Home,223.22,145.62,47
+73,Cushion Set 1,Home,346.48,240.62,70
+74,Cushion Set 2,Home,58.49,35.38,429
+75,Cushion Set 3,Home,434.99,190.1,117
+76,Cushion Set 4,Home,282.05,112.56,113
+77,Kitchen Organizer 1,Home,160.92,70.39,492
+78,Kitchen Organizer 2,Home,65.43,41.4,458
+79,Kitchen Organizer 3,Home,288.65,106.14,296
+80,Kitchen Organizer 4,Home,422.93,291.46,494
+81,Premium Coffee Beans 1,Food,384.18,166.25,228
+82,Premium Coffee Beans 2,Food,258.25,109.71,225
+83,Premium Coffee Beans 3,Food,454.15,185.12,21
+84,Premium Coffee Beans 4,Food,493.1,218.36,421
+85,Dates Box 1,Food,399.01,179.49,376
+86,Dates Box 2,Food,479.94,335.19,304
+87,Dates Box 3,Food,341.08,177.48,117
+88,Dates Box 4,Food,169.45,116.76,316
+89,Dark Chocolate 1,Food,375.8,139.55,180
+90,Dark Chocolate 2,Food,56.87,31.53,277
+91,Dark Chocolate 3,Food,462.11,247.64,49
+92,Dark Chocolate 4,Food,481.57,182.05,115
+93,Honey 1,Food,62.21,23.25,461
+94,Honey 2,Food,140.55,55.09,475
+95,Honey 3,Food,297.75,164.54,40
+96,Honey 4,Food,321.11,159.5,318
+97,Mixed Nuts 1,Food,295.66,136.22,153
+98,Mixed Nuts 2,Food,126.0,75.68,142
+99,Mixed Nuts 3,Food,154.84,61.29,350
+100,Mixed Nuts 4,Food,171.0,78.77,404

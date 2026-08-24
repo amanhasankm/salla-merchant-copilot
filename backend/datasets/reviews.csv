@@ -1,0 +1,1501 @@
+review_id,product_id,rating,review_text,date
+1,37,4,Very good quality.,2026-06-18
+2,35,5,Really happy with my purchase.,2026-04-08
+3,42,4,Great product and fast delivery.,2026-04-27
+4,30,5,Excellent product.,2026-02-16
+5,15,2,Not satisfied with the purchase.,2026-06-25
+6,2,2,Not satisfied with the purchase.,2026-06-20
+7,8,3,Average quality.,2026-06-09
+8,55,4,Really happy with my purchase.,2026-05-23
+9,23,5,Very good quality.,2026-05-04
+10,4,5,Really happy with my purchase.,2026-04-29
+11,18,4,Great product and fast delivery.,2026-05-01
+12,46,4,Really happy with my purchase.,2026-07-07
+13,76,5,Really happy with my purchase.,2026-03-05
+14,33,4,Great product and fast delivery.,2026-02-27
+15,35,5,Highly recommended.,2026-04-01
+16,67,5,Highly recommended.,2026-07-29
+17,76,5,Really happy with my purchase.,2026-05-01
+18,57,4,Excellent product.,2026-03-06
+19,66,4,Highly recommended.,2026-03-12
+20,33,2,Not as expected.,2026-05-06
+21,35,5,Great product and fast delivery.,2026-05-26
+22,4,2,Not as expected.,2026-03-31
+23,46,5,Really happy with my purchase.,2026-06-12
+24,38,5,Highly recommended.,2026-07-21
+25,64,3,Product is okay.,2026-02-13
+26,54,5,Really happy with my purchase.,2026-04-06
+27,48,5,Very good quality.,2026-07-12
+28,57,5,Very good quality.,2026-07-22
+29,34,3,Nothing special.,2026-02-25
+30,67,5,Excellent product.,2026-05-13
+31,62,5,Great product and fast delivery.,2026-06-06
+32,14,3,Average quality.,2026-05-06
+33,94,5,Very good quality.,2026-08-03
+34,77,4,Highly recommended.,2026-08-02
+35,29,5,Very good quality.,2026-08-03
+36,26,5,Great product and fast delivery.,2026-06-06
+37,96,5,Very good quality.,2026-02-14
+38,46,2,I expected better.,2026-05-16
+39,57,5,Highly recommended.,2026-05-23
+40,96,5,Very good quality.,2026-06-04
+41,14,4,Very good quality.,2026-08-10
+42,37,2,Not as expected.,2026-03-30
+43,51,4,Highly recommended.,2026-04-13
+44,29,5,Highly recommended.,2026-06-28
+45,48,2,I expected better.,2026-05-15
+46,24,4,Excellent product.,2026-05-18
+47,97,5,Excellent product.,2026-07-21
+48,79,5,Great product and fast delivery.,2026-06-23
+49,49,5,Excellent product.,2026-02-20
+50,16,5,Very good quality.,2026-07-25
+51,99,5,Excellent product.,2026-04-08
+52,87,4,Really happy with my purchase.,2026-03-12
+53,97,4,Very good quality.,2026-06-19
+54,54,5,Very good quality.,2026-07-23
+55,79,4,Really happy with my purchase.,2026-05-12
+56,10,4,Very good quality.,2026-04-07
+57,62,5,Excellent product.,2026-06-20
+58,44,4,Very good quality.,2026-03-10
+59,95,5,Really happy with my purchase.,2026-04-18
+60,29,5,Highly recommended.,2026-05-20
+61,10,5,Great product and fast delivery.,2026-04-02
+62,47,5,Really happy with my purchase.,2026-07-03
+63,36,4,Highly recommended.,2026-07-30
+64,87,4,Very good quality.,2026-07-23
+65,77,5,Excellent product.,2026-08-02
+66,100,5,Really happy with my purchase.,2026-07-01
+67,97,5,Great product and fast delivery.,2026-02-27
+68,10,3,Product is okay.,2026-07-08
+69,43,5,Excellent product.,2026-03-27
+70,70,4,Really happy with my purchase.,2026-07-12
+71,30,5,Great product and fast delivery.,2026-06-28
+72,20,3,Nothing special.,2026-07-09
+73,9,5,Really happy with my purchase.,2026-06-14
+74,64,5,Really happy with my purchase.,2026-02-22
+75,72,5,Excellent product.,2026-05-09
+76,53,4,Highly recommended.,2026-07-23
+77,82,5,Highly recommended.,2026-03-26
+78,95,5,Very good quality.,2026-02-27
+79,5,5,Great product and fast delivery.,2026-05-30
+80,28,4,Highly recommended.,2026-07-22
+81,14,4,Very good quality.,2026-03-23
+82,19,5,Excellent product.,2026-08-01
+83,20,5,Great product and fast delivery.,2026-06-13
+84,71,5,Very good quality.,2026-08-09
+85,60,5,Great product and fast delivery.,2026-02-26
+86,98,4,Great product and fast delivery.,2026-07-30
+87,11,5,Really happy with my purchase.,2026-04-12
+88,22,4,Excellent product.,2026-03-07
+89,20,3,Average quality.,2026-02-24
+90,65,4,Really happy with my purchase.,2026-04-02
+91,28,5,Highly recommended.,2026-03-20
+92,23,4,Excellent product.,2026-03-20
+93,33,1,Quality was disappointing.,2026-08-09
+94,14,5,Excellent product.,2026-03-27
+95,47,5,Excellent product.,2026-08-07
+96,34,5,Very good quality.,2026-07-02
+97,26,5,Very good quality.,2026-05-25
+98,61,5,Highly recommended.,2026-06-01
+99,21,5,Really happy with my purchase.,2026-02-16
+100,88,5,Really happy with my purchase.,2026-08-05
+101,75,4,Highly recommended.,2026-02-16
+102,44,3,It is fine for the price.,2026-07-24
+103,40,1,Product quality has declined.,2026-06-19
+104,98,5,Great product and fast delivery.,2026-02-16
+105,5,4,Excellent product.,2026-06-18
+106,72,5,Highly recommended.,2026-06-30
+107,62,5,Really happy with my purchase.,2026-03-14
+108,16,4,Really happy with my purchase.,2026-02-24
+109,17,5,Excellent product.,2026-06-30
+110,25,5,Really happy with my purchase.,2026-06-03
+111,49,4,Highly recommended.,2026-07-29
+112,61,5,Highly recommended.,2026-04-08
+113,7,5,Really happy with my purchase.,2026-06-07
+114,17,5,Excellent product.,2026-06-08
+115,82,4,Really happy with my purchase.,2026-03-29
+116,87,5,Great product and fast delivery.,2026-04-03
+117,10,5,Very good quality.,2026-07-04
+118,49,5,Highly recommended.,2026-07-07
+119,21,5,Highly recommended.,2026-04-25
+120,52,5,Very good quality.,2026-03-24
+121,22,3,It is fine for the price.,2026-04-30
+122,49,5,Very good quality.,2026-07-20
+123,52,5,Very good quality.,2026-08-02
+124,79,5,Highly recommended.,2026-05-28
+125,73,3,Nothing special.,2026-05-22
+126,73,4,Very good quality.,2026-02-12
+127,24,5,Great product and fast delivery.,2026-05-03
+128,98,5,Really happy with my purchase.,2026-04-19
+129,35,5,Highly recommended.,2026-08-07
+130,76,4,Excellent product.,2026-06-07
+131,14,5,Highly recommended.,2026-06-19
+132,48,5,Really happy with my purchase.,2026-08-01
+133,37,5,Excellent product.,2026-07-25
+134,55,4,Really happy with my purchase.,2026-04-16
+135,94,1,Not satisfied with the purchase.,2026-06-20
+136,77,5,Really happy with my purchase.,2026-03-04
+137,42,4,Highly recommended.,2026-04-28
+138,8,5,Very good quality.,2026-07-31
+139,93,5,Highly recommended.,2026-08-05
+140,21,4,Excellent product.,2026-08-04
+141,83,2,Product quality has declined.,2026-08-10
+142,73,4,Excellent product.,2026-03-07
+143,39,5,Really happy with my purchase.,2026-05-16
+144,59,3,Average quality.,2026-07-05
+145,13,4,Great product and fast delivery.,2026-05-06
+146,80,5,Great product and fast delivery.,2026-05-06
+147,18,4,Great product and fast delivery.,2026-05-29
+148,76,5,Really happy with my purchase.,2026-03-02
+149,77,5,Highly recommended.,2026-08-05
+150,97,4,Excellent product.,2026-07-02
+151,12,4,Highly recommended.,2026-07-13
+152,48,5,Highly recommended.,2026-02-22
+153,42,5,Great product and fast delivery.,2026-08-07
+154,20,5,Highly recommended.,2026-05-09
+155,9,4,Very good quality.,2026-02-18
+156,24,4,Great product and fast delivery.,2026-07-21
+157,99,2,Not as expected.,2026-05-19
+158,20,4,Really happy with my purchase.,2026-05-22
+159,32,5,Highly recommended.,2026-07-15
+160,6,4,Very good quality.,2026-05-19
+161,20,4,Highly recommended.,2026-05-17
+162,37,5,Great product and fast delivery.,2026-07-12
+163,7,3,Product is okay.,2026-06-14
+164,7,5,Highly recommended.,2026-06-28
+165,17,5,Great product and fast delivery.,2026-06-14
+166,54,4,Really happy with my purchase.,2026-07-13
+167,56,2,I expected better.,2026-05-14
+168,18,4,Excellent product.,2026-02-17
+169,62,5,Great product and fast delivery.,2026-03-28
+170,79,5,Very good quality.,2026-05-13
+171,70,5,Highly recommended.,2026-03-11
+172,32,3,Average quality.,2026-06-23
+173,61,4,Very good quality.,2026-07-28
+174,67,5,Great product and fast delivery.,2026-02-17
+175,48,4,Excellent product.,2026-03-01
+176,67,5,Really happy with my purchase.,2026-04-29
+177,86,4,Excellent product.,2026-02-21
+178,36,4,Very good quality.,2026-07-06
+179,9,5,Very good quality.,2026-02-23
+180,3,5,Excellent product.,2026-08-04
+181,62,5,Really happy with my purchase.,2026-06-17
+182,7,4,Excellent product.,2026-06-13
+183,33,5,Really happy with my purchase.,2026-07-09
+184,34,5,Very good quality.,2026-03-03
+185,46,5,Really happy with my purchase.,2026-05-30
+186,54,5,Really happy with my purchase.,2026-03-21
+187,73,4,Highly recommended.,2026-04-07
+188,7,5,Highly recommended.,2026-04-16
+189,95,5,Very good quality.,2026-06-06
+190,5,5,Very good quality.,2026-04-25
+191,72,4,Highly recommended.,2026-06-15
+192,43,5,Really happy with my purchase.,2026-07-14
+193,1,5,Really happy with my purchase.,2026-06-14
+194,33,5,Very good quality.,2026-06-04
+195,45,5,Really happy with my purchase.,2026-03-23
+196,63,5,Really happy with my purchase.,2026-05-18
+197,48,4,Great product and fast delivery.,2026-05-20
+198,51,5,Excellent product.,2026-02-26
+199,38,5,Excellent product.,2026-04-22
+200,70,4,Highly recommended.,2026-03-12
+201,82,3,Nothing special.,2026-06-10
+202,12,4,Very good quality.,2026-02-26
+203,24,5,Really happy with my purchase.,2026-03-23
+204,74,5,Great product and fast delivery.,2026-04-07
+205,89,5,Great product and fast delivery.,2026-03-16
+206,92,5,Excellent product.,2026-06-14
+207,44,4,Highly recommended.,2026-03-29
+208,41,4,Really happy with my purchase.,2026-04-10
+209,16,4,Very good quality.,2026-03-19
+210,73,4,Great product and fast delivery.,2026-03-08
+211,63,5,Really happy with my purchase.,2026-05-15
+212,13,5,Excellent product.,2026-02-27
+213,95,5,Excellent product.,2026-04-20
+214,80,5,Very good quality.,2026-04-27
+215,95,5,Highly recommended.,2026-07-05
+216,7,5,Great product and fast delivery.,2026-05-09
+217,52,4,Excellent product.,2026-04-07
+218,60,5,Great product and fast delivery.,2026-05-01
+219,28,5,Really happy with my purchase.,2026-03-24
+220,93,1,Product quality has declined.,2026-04-28
+221,52,4,Really happy with my purchase.,2026-05-08
+222,17,3,Product is okay.,2026-02-25
+223,16,5,Really happy with my purchase.,2026-07-12
+224,22,2,I expected better.,2026-02-21
+225,45,5,Highly recommended.,2026-03-21
+226,80,5,Very good quality.,2026-04-09
+227,28,5,Excellent product.,2026-05-30
+228,47,5,Very good quality.,2026-07-12
+229,40,4,Great product and fast delivery.,2026-03-22
+230,94,5,Really happy with my purchase.,2026-08-07
+231,34,4,Really happy with my purchase.,2026-05-22
+232,90,5,Very good quality.,2026-04-10
+233,65,5,Highly recommended.,2026-03-30
+234,55,5,Highly recommended.,2026-02-24
+235,61,5,Very good quality.,2026-06-09
+236,80,1,I expected better.,2026-04-14
+237,27,5,Very good quality.,2026-06-28
+238,82,3,Nothing special.,2026-07-17
+239,62,5,Great product and fast delivery.,2026-06-06
+240,72,4,Really happy with my purchase.,2026-06-26
+241,54,5,Excellent product.,2026-05-12
+242,72,5,Great product and fast delivery.,2026-07-23
+243,27,5,Excellent product.,2026-05-24
+244,91,4,Excellent product.,2026-03-21
+245,18,5,Highly recommended.,2026-05-10
+246,29,5,Really happy with my purchase.,2026-08-01
+247,100,4,Really happy with my purchase.,2026-05-31
+248,8,3,Average quality.,2026-05-09
+249,51,5,Really happy with my purchase.,2026-06-26
+250,22,5,Highly recommended.,2026-08-08
+251,55,5,Really happy with my purchase.,2026-07-17
+252,57,5,Excellent product.,2026-06-03
+253,67,5,Really happy with my purchase.,2026-07-18
+254,51,5,Very good quality.,2026-03-17
+255,60,5,Excellent product.,2026-02-16
+256,43,4,Great product and fast delivery.,2026-07-01
+257,82,4,Excellent product.,2026-07-02
+258,36,1,I expected better.,2026-03-16
+259,71,5,Excellent product.,2026-05-05
+260,37,4,Excellent product.,2026-06-15
+261,73,5,Really happy with my purchase.,2026-07-15
+262,62,1,Not as expected.,2026-05-26
+263,67,5,Really happy with my purchase.,2026-03-15
+264,19,5,Great product and fast delivery.,2026-06-30
+265,41,5,Really happy with my purchase.,2026-05-08
+266,29,5,Really happy with my purchase.,2026-07-24
+267,89,5,Very good quality.,2026-07-14
+268,48,4,Really happy with my purchase.,2026-05-21
+269,91,4,Great product and fast delivery.,2026-07-15
+270,45,5,Very good quality.,2026-05-04
+271,51,5,Great product and fast delivery.,2026-06-27
+272,1,2,Quality was disappointing.,2026-02-21
+273,31,5,Great product and fast delivery.,2026-02-18
+274,99,5,Excellent product.,2026-03-12
+275,23,4,Great product and fast delivery.,2026-02-14
+276,80,3,Average quality.,2026-03-02
+277,18,5,Highly recommended.,2026-08-01
+278,81,4,Really happy with my purchase.,2026-08-06
+279,98,4,Excellent product.,2026-06-07
+280,33,4,Very good quality.,2026-03-29
+281,52,5,Really happy with my purchase.,2026-05-22
+282,37,2,I expected better.,2026-04-15
+283,70,4,Great product and fast delivery.,2026-06-22
+284,52,5,Excellent product.,2026-05-08
+285,92,4,Excellent product.,2026-06-12
+286,2,1,I expected better.,2026-06-20
+287,7,4,Great product and fast delivery.,2026-06-05
+288,15,5,Really happy with my purchase.,2026-06-25
+289,80,5,Highly recommended.,2026-07-07
+290,2,2,I expected better.,2026-03-20
+291,11,5,Really happy with my purchase.,2026-06-23
+292,61,4,Excellent product.,2026-05-05
+293,87,2,Not as expected.,2026-04-16
+294,14,4,Very good quality.,2026-05-16
+295,22,5,Excellent product.,2026-04-03
+296,98,4,Great product and fast delivery.,2026-07-03
+297,81,5,Very good quality.,2026-08-05
+298,64,5,Excellent product.,2026-07-17
+299,77,4,Great product and fast delivery.,2026-07-15
+300,7,5,Great product and fast delivery.,2026-03-07
+301,17,5,Great product and fast delivery.,2026-03-09
+302,93,5,Very good quality.,2026-04-19
+303,91,4,Highly recommended.,2026-06-16
+304,81,5,Really happy with my purchase.,2026-07-28
+305,47,4,Highly recommended.,2026-07-02
+306,97,5,Great product and fast delivery.,2026-06-28
+307,21,5,Highly recommended.,2026-06-22
+308,11,5,Excellent product.,2026-04-20
+309,20,4,Very good quality.,2026-07-11
+310,11,5,Really happy with my purchase.,2026-06-22
+311,71,2,Product quality has declined.,2026-07-09
+312,89,5,Really happy with my purchase.,2026-07-02
+313,84,5,Highly recommended.,2026-02-12
+314,84,1,Product quality has declined.,2026-07-16
+315,15,5,Highly recommended.,2026-06-06
+316,2,5,Excellent product.,2026-04-10
+317,81,5,Excellent product.,2026-06-13
+318,81,5,Very good quality.,2026-03-06
+319,60,5,Very good quality.,2026-07-04
+320,73,3,It is fine for the price.,2026-05-16
+321,2,3,Product quality has declined.,2026-07-26
+322,88,5,Very good quality.,2026-02-16
+323,18,4,Highly recommended.,2026-04-30
+324,98,4,Excellent product.,2026-07-10
+325,48,4,Excellent product.,2026-03-26
+326,87,5,Excellent product.,2026-03-18
+327,89,2,Not satisfied with the purchase.,2026-02-14
+328,38,4,Excellent product.,2026-06-28
+329,92,5,Very good quality.,2026-03-29
+330,82,5,Great product and fast delivery.,2026-04-01
+331,93,5,Highly recommended.,2026-07-04
+332,5,5,Very good quality.,2026-03-23
+333,36,4,Excellent product.,2026-05-25
+334,29,4,Highly recommended.,2026-06-24
+335,71,5,Excellent product.,2026-05-05
+336,80,4,Excellent product.,2026-02-14
+337,56,5,Really happy with my purchase.,2026-07-03
+338,63,4,Excellent product.,2026-03-22
+339,45,5,Very good quality.,2026-04-22
+340,77,4,Excellent product.,2026-07-06
+341,65,5,Excellent product.,2026-02-17
+342,98,5,Highly recommended.,2026-07-08
+343,55,4,Really happy with my purchase.,2026-02-18
+344,15,5,Highly recommended.,2026-04-28
+345,36,5,Very good quality.,2026-06-07
+346,2,3,Product quality has declined.,2026-03-01
+347,44,5,Excellent product.,2026-02-28
+348,95,2,Product quality has declined.,2026-03-12
+349,57,5,Excellent product.,2026-06-12
+350,66,5,Great product and fast delivery.,2026-07-28
+351,20,4,Excellent product.,2026-07-26
+352,88,5,Highly recommended.,2026-05-19
+353,49,4,Really happy with my purchase.,2026-02-24
+354,75,3,Nothing special.,2026-04-14
+355,99,4,Highly recommended.,2026-03-24
+356,48,4,Really happy with my purchase.,2026-06-03
+357,28,2,I expected better.,2026-02-27
+358,16,5,Very good quality.,2026-08-02
+359,93,3,Nothing special.,2026-07-04
+360,71,5,Highly recommended.,2026-06-26
+361,7,5,Very good quality.,2026-07-31
+362,92,5,Very good quality.,2026-03-09
+363,55,4,Excellent product.,2026-06-28
+364,52,4,Really happy with my purchase.,2026-03-03
+365,64,2,Not satisfied with the purchase.,2026-02-15
+366,28,5,Great product and fast delivery.,2026-06-15
+367,13,5,Highly recommended.,2026-02-22
+368,15,2,Not satisfied with the purchase.,2026-05-11
+369,66,5,Excellent product.,2026-04-28
+370,9,5,Great product and fast delivery.,2026-04-15
+371,74,5,Very good quality.,2026-02-14
+372,28,5,Great product and fast delivery.,2026-02-27
+373,48,5,Really happy with my purchase.,2026-05-21
+374,98,5,Excellent product.,2026-06-01
+375,97,5,Great product and fast delivery.,2026-02-14
+376,57,5,Highly recommended.,2026-04-20
+377,31,5,Very good quality.,2026-05-25
+378,27,3,Average quality.,2026-04-19
+379,29,5,Very good quality.,2026-07-24
+380,20,4,Excellent product.,2026-03-31
+381,74,5,Great product and fast delivery.,2026-05-18
+382,31,5,Great product and fast delivery.,2026-02-22
+383,100,5,Excellent product.,2026-02-19
+384,77,5,Very good quality.,2026-05-24
+385,4,5,Highly recommended.,2026-05-17
+386,89,4,Very good quality.,2026-03-15
+387,13,4,Great product and fast delivery.,2026-07-21
+388,53,5,Highly recommended.,2026-06-14
+389,38,3,Product is okay.,2026-07-17
+390,98,4,Very good quality.,2026-06-22
+391,46,3,Product is okay.,2026-05-02
+392,26,4,Great product and fast delivery.,2026-07-25
+393,1,4,Very good quality.,2026-04-12
+394,8,5,Great product and fast delivery.,2026-04-21
+395,57,5,Highly recommended.,2026-06-17
+396,26,4,Excellent product.,2026-06-10
+397,90,5,Very good quality.,2026-07-24
+398,37,4,Excellent product.,2026-03-21
+399,93,4,Excellent product.,2026-07-20
+400,77,5,Very good quality.,2026-05-09
+401,93,5,Really happy with my purchase.,2026-07-15
+402,16,5,Very good quality.,2026-06-11
+403,56,4,Highly recommended.,2026-03-26
+404,48,5,Highly recommended.,2026-06-17
+405,21,4,Highly recommended.,2026-04-25
+406,34,5,Excellent product.,2026-04-06
+407,79,4,Highly recommended.,2026-02-20
+408,68,5,Great product and fast delivery.,2026-05-01
+409,66,5,Excellent product.,2026-02-13
+410,82,3,It is fine for the price.,2026-03-06
+411,38,5,Highly recommended.,2026-07-01
+412,59,4,Highly recommended.,2026-07-01
+413,95,5,Excellent product.,2026-05-04
+414,49,3,Product is okay.,2026-04-13
+415,37,5,Very good quality.,2026-03-07
+416,93,4,Highly recommended.,2026-05-17
+417,42,5,Very good quality.,2026-07-30
+418,14,5,Really happy with my purchase.,2026-04-04
+419,68,5,Really happy with my purchase.,2026-03-30
+420,80,4,Very good quality.,2026-06-08
+421,80,5,Very good quality.,2026-05-25
+422,97,5,Really happy with my purchase.,2026-07-07
+423,86,5,Really happy with my purchase.,2026-02-17
+424,13,5,Highly recommended.,2026-03-25
+425,23,4,Excellent product.,2026-03-17
+426,14,3,Average quality.,2026-05-07
+427,31,5,Great product and fast delivery.,2026-04-23
+428,34,4,Excellent product.,2026-02-12
+429,59,5,Great product and fast delivery.,2026-03-02
+430,95,3,Average quality.,2026-05-04
+431,76,4,Highly recommended.,2026-06-07
+432,74,5,Excellent product.,2026-05-28
+433,13,3,Average quality.,2026-05-12
+434,31,2,Not satisfied with the purchase.,2026-04-08
+435,52,5,Very good quality.,2026-04-07
+436,75,4,Highly recommended.,2026-05-16
+437,61,5,Really happy with my purchase.,2026-06-15
+438,88,5,Highly recommended.,2026-03-10
+439,22,4,Highly recommended.,2026-05-15
+440,15,5,Excellent product.,2026-08-08
+441,77,4,Great product and fast delivery.,2026-02-13
+442,8,5,Highly recommended.,2026-07-16
+443,5,1,Product quality has declined.,2026-03-05
+444,66,5,Very good quality.,2026-05-28
+445,53,5,Great product and fast delivery.,2026-05-27
+446,50,5,Great product and fast delivery.,2026-02-13
+447,22,5,Great product and fast delivery.,2026-03-07
+448,90,5,Excellent product.,2026-03-13
+449,87,5,Really happy with my purchase.,2026-07-27
+450,68,5,Really happy with my purchase.,2026-04-15
+451,34,5,Very good quality.,2026-03-02
+452,8,3,Product is okay.,2026-05-26
+453,7,1,Quality was disappointing.,2026-06-27
+454,43,5,Very good quality.,2026-06-15
+455,6,4,Very good quality.,2026-04-24
+456,42,4,Great product and fast delivery.,2026-07-10
+457,47,5,Very good quality.,2026-03-16
+458,21,5,Highly recommended.,2026-06-02
+459,43,2,Not satisfied with the purchase.,2026-02-18
+460,16,5,Great product and fast delivery.,2026-07-22
+461,89,4,Really happy with my purchase.,2026-04-28
+462,77,5,Great product and fast delivery.,2026-04-24
+463,42,5,Really happy with my purchase.,2026-07-03
+464,36,5,Excellent product.,2026-07-23
+465,27,4,Very good quality.,2026-02-15
+466,6,4,Excellent product.,2026-03-15
+467,41,5,Really happy with my purchase.,2026-05-02
+468,29,5,Excellent product.,2026-06-03
+469,65,5,Really happy with my purchase.,2026-05-22
+470,80,5,Excellent product.,2026-04-20
+471,100,4,Very good quality.,2026-06-07
+472,66,5,Great product and fast delivery.,2026-03-03
+473,59,5,Excellent product.,2026-05-08
+474,56,3,It is fine for the price.,2026-02-28
+475,22,2,Product quality has declined.,2026-02-21
+476,35,5,Excellent product.,2026-05-12
+477,82,5,Highly recommended.,2026-06-29
+478,17,5,Excellent product.,2026-05-01
+479,9,4,Very good quality.,2026-03-02
+480,37,5,Great product and fast delivery.,2026-06-14
+481,61,5,Great product and fast delivery.,2026-07-05
+482,94,4,Really happy with my purchase.,2026-08-07
+483,29,5,Excellent product.,2026-07-27
+484,57,5,Excellent product.,2026-06-05
+485,53,5,Great product and fast delivery.,2026-05-10
+486,39,5,Highly recommended.,2026-04-20
+487,35,5,Very good quality.,2026-03-04
+488,32,5,Really happy with my purchase.,2026-05-29
+489,62,5,Very good quality.,2026-06-01
+490,23,5,Highly recommended.,2026-07-27
+491,72,4,Very good quality.,2026-07-24
+492,26,5,Excellent product.,2026-02-22
+493,41,5,Highly recommended.,2026-03-02
+494,57,4,Very good quality.,2026-03-24
+495,19,5,Highly recommended.,2026-03-12
+496,26,5,Excellent product.,2026-03-30
+497,3,5,Great product and fast delivery.,2026-03-17
+498,70,5,Very good quality.,2026-08-06
+499,37,5,Very good quality.,2026-05-27
+500,24,5,Excellent product.,2026-05-22
+501,20,5,Very good quality.,2026-03-16
+502,94,5,Excellent product.,2026-03-16
+503,77,4,Highly recommended.,2026-06-09
+504,34,5,Very good quality.,2026-08-07
+505,7,5,Highly recommended.,2026-08-04
+506,4,5,Really happy with my purchase.,2026-06-23
+507,96,3,Average quality.,2026-03-03
+508,99,3,Product is okay.,2026-03-04
+509,92,5,Excellent product.,2026-02-15
+510,98,4,Great product and fast delivery.,2026-04-03
+511,54,1,Not as expected.,2026-06-12
+512,67,3,Nothing special.,2026-05-14
+513,90,5,Really happy with my purchase.,2026-07-05
+514,61,4,Excellent product.,2026-07-23
+515,21,5,Great product and fast delivery.,2026-02-23
+516,85,5,Really happy with my purchase.,2026-04-06
+517,14,5,Very good quality.,2026-06-23
+518,74,4,Excellent product.,2026-05-18
+519,24,4,Very good quality.,2026-04-14
+520,43,5,Highly recommended.,2026-03-29
+521,52,5,Excellent product.,2026-02-16
+522,30,5,Excellent product.,2026-07-23
+523,99,1,Product quality has declined.,2026-04-21
+524,72,4,Great product and fast delivery.,2026-03-11
+525,7,3,Average quality.,2026-03-21
+526,80,2,Quality was disappointing.,2026-05-02
+527,88,5,Great product and fast delivery.,2026-07-19
+528,76,5,Really happy with my purchase.,2026-04-08
+529,77,4,Great product and fast delivery.,2026-06-17
+530,25,4,Very good quality.,2026-05-17
+531,54,5,Highly recommended.,2026-03-02
+532,34,5,Great product and fast delivery.,2026-05-21
+533,17,3,Product is okay.,2026-03-23
+534,35,5,Really happy with my purchase.,2026-07-01
+535,73,4,Excellent product.,2026-08-06
+536,17,3,Nothing special.,2026-03-13
+537,85,3,Average quality.,2026-03-22
+538,26,3,It is fine for the price.,2026-03-07
+539,47,5,Very good quality.,2026-06-09
+540,62,5,Excellent product.,2026-08-04
+541,46,5,Very good quality.,2026-05-15
+542,32,5,Excellent product.,2026-03-26
+543,41,5,Excellent product.,2026-08-08
+544,57,4,Excellent product.,2026-06-12
+545,50,4,Really happy with my purchase.,2026-03-29
+546,77,5,Really happy with my purchase.,2026-07-21
+547,54,5,Really happy with my purchase.,2026-06-09
+548,42,4,Really happy with my purchase.,2026-08-03
+549,24,5,Highly recommended.,2026-02-22
+550,21,5,Very good quality.,2026-04-21
+551,41,5,Very good quality.,2026-03-22
+552,38,5,Very good quality.,2026-03-04
+553,56,5,Very good quality.,2026-02-25
+554,71,4,Really happy with my purchase.,2026-06-24
+555,67,4,Highly recommended.,2026-03-06
+556,86,2,I expected better.,2026-03-27
+557,24,4,Excellent product.,2026-07-17
+558,11,5,Great product and fast delivery.,2026-05-29
+559,56,5,Excellent product.,2026-03-18
+560,42,5,Excellent product.,2026-05-08
+561,49,5,Really happy with my purchase.,2026-06-06
+562,44,4,Very good quality.,2026-04-04
+563,71,4,Really happy with my purchase.,2026-08-08
+564,56,4,Really happy with my purchase.,2026-06-22
+565,45,5,Great product and fast delivery.,2026-05-09
+566,48,5,Very good quality.,2026-07-04
+567,66,4,Highly recommended.,2026-07-08
+568,84,5,Very good quality.,2026-06-25
+569,38,5,Very good quality.,2026-05-21
+570,44,5,Very good quality.,2026-06-18
+571,95,4,Great product and fast delivery.,2026-03-15
+572,89,4,Highly recommended.,2026-05-21
+573,98,5,Excellent product.,2026-07-22
+574,89,5,Highly recommended.,2026-05-16
+575,95,5,Excellent product.,2026-06-21
+576,61,2,Not satisfied with the purchase.,2026-06-06
+577,21,5,Excellent product.,2026-02-22
+578,16,1,I expected better.,2026-06-11
+579,94,5,Excellent product.,2026-07-23
+580,86,4,Excellent product.,2026-02-20
+581,46,4,Very good quality.,2026-02-26
+582,92,5,Great product and fast delivery.,2026-06-26
+583,57,4,Really happy with my purchase.,2026-05-08
+584,96,4,Really happy with my purchase.,2026-07-22
+585,8,5,Really happy with my purchase.,2026-02-26
+586,45,5,Very good quality.,2026-06-23
+587,2,1,Product quality has declined.,2026-05-30
+588,43,2,Not as expected.,2026-03-22
+589,38,5,Very good quality.,2026-02-18
+590,61,5,Very good quality.,2026-02-23
+591,71,5,Excellent product.,2026-07-26
+592,36,5,Very good quality.,2026-04-12
+593,82,4,Really happy with my purchase.,2026-07-15
+594,68,4,Highly recommended.,2026-07-26
+595,100,4,Very good quality.,2026-06-20
+596,76,4,Highly recommended.,2026-02-24
+597,67,5,Highly recommended.,2026-07-22
+598,92,4,Highly recommended.,2026-05-10
+599,38,5,Highly recommended.,2026-04-17
+600,53,5,Great product and fast delivery.,2026-08-01
+601,11,5,Really happy with my purchase.,2026-04-21
+602,25,5,Really happy with my purchase.,2026-02-25
+603,11,4,Very good quality.,2026-05-13
+604,67,5,Great product and fast delivery.,2026-04-18
+605,51,2,Quality was disappointing.,2026-03-19
+606,41,4,Great product and fast delivery.,2026-07-21
+607,97,5,Really happy with my purchase.,2026-07-26
+608,37,2,Product quality has declined.,2026-05-01
+609,80,5,Great product and fast delivery.,2026-07-07
+610,47,5,Excellent product.,2026-02-12
+611,15,5,Highly recommended.,2026-04-28
+612,79,4,Very good quality.,2026-05-03
+613,35,4,Very good quality.,2026-05-03
+614,29,5,Excellent product.,2026-06-25
+615,95,5,Great product and fast delivery.,2026-04-01
+616,42,4,Very good quality.,2026-07-30
+617,54,5,Excellent product.,2026-02-13
+618,4,5,Very good quality.,2026-07-04
+619,85,5,Excellent product.,2026-05-05
+620,80,5,Really happy with my purchase.,2026-07-22
+621,100,4,Really happy with my purchase.,2026-02-27
+622,51,5,Highly recommended.,2026-04-23
+623,26,2,I expected better.,2026-04-02
+624,67,5,Great product and fast delivery.,2026-03-22
+625,62,5,Really happy with my purchase.,2026-06-04
+626,83,5,Highly recommended.,2026-03-25
+627,98,5,Really happy with my purchase.,2026-04-28
+628,66,3,Nothing special.,2026-04-18
+629,43,4,Really happy with my purchase.,2026-04-27
+630,72,5,Really happy with my purchase.,2026-03-14
+631,11,4,Great product and fast delivery.,2026-06-15
+632,31,5,Highly recommended.,2026-04-27
+633,23,4,Great product and fast delivery.,2026-07-10
+634,78,3,Average quality.,2026-03-09
+635,46,5,Great product and fast delivery.,2026-08-03
+636,74,4,Highly recommended.,2026-03-11
+637,82,5,Very good quality.,2026-07-25
+638,6,5,Very good quality.,2026-04-25
+639,78,4,Great product and fast delivery.,2026-07-18
+640,89,4,Really happy with my purchase.,2026-04-11
+641,3,4,Really happy with my purchase.,2026-05-29
+642,23,5,Really happy with my purchase.,2026-03-14
+643,72,5,Really happy with my purchase.,2026-07-16
+644,97,4,Really happy with my purchase.,2026-04-18
+645,6,5,Highly recommended.,2026-06-23
+646,18,4,Really happy with my purchase.,2026-04-06
+647,10,5,Very good quality.,2026-04-19
+648,14,5,Great product and fast delivery.,2026-02-27
+649,82,2,Not as expected.,2026-03-16
+650,45,5,Great product and fast delivery.,2026-05-29
+651,29,4,Excellent product.,2026-05-09
+652,28,5,Excellent product.,2026-03-30
+653,82,3,It is fine for the price.,2026-05-17
+654,70,5,Really happy with my purchase.,2026-03-11
+655,10,5,Very good quality.,2026-03-15
+656,6,5,Very good quality.,2026-02-25
+657,96,5,Very good quality.,2026-06-07
+658,3,4,Excellent product.,2026-03-01
+659,69,5,Excellent product.,2026-02-26
+660,91,4,Really happy with my purchase.,2026-02-13
+661,64,5,Excellent product.,2026-05-14
+662,35,5,Great product and fast delivery.,2026-05-08
+663,98,5,Excellent product.,2026-08-02
+664,81,4,Highly recommended.,2026-04-30
+665,34,4,Highly recommended.,2026-04-26
+666,51,4,Highly recommended.,2026-03-26
+667,97,5,Great product and fast delivery.,2026-08-02
+668,32,5,Great product and fast delivery.,2026-07-18
+669,13,5,Very good quality.,2026-07-05
+670,66,4,Really happy with my purchase.,2026-04-09
+671,48,5,Highly recommended.,2026-05-09
+672,29,5,Excellent product.,2026-07-03
+673,99,5,Great product and fast delivery.,2026-06-26
+674,13,2,Not as expected.,2026-05-25
+675,17,4,Very good quality.,2026-04-06
+676,19,5,Highly recommended.,2026-03-05
+677,76,5,Great product and fast delivery.,2026-02-14
+678,17,2,Not satisfied with the purchase.,2026-02-14
+679,50,5,Highly recommended.,2026-04-06
+680,78,5,Really happy with my purchase.,2026-02-21
+681,3,5,Great product and fast delivery.,2026-06-13
+682,34,4,Great product and fast delivery.,2026-06-11
+683,6,5,Very good quality.,2026-04-14
+684,4,5,Really happy with my purchase.,2026-07-14
+685,38,4,Highly recommended.,2026-03-24
+686,80,5,Really happy with my purchase.,2026-07-14
+687,60,5,Very good quality.,2026-05-11
+688,66,5,Excellent product.,2026-04-02
+689,36,5,Highly recommended.,2026-06-02
+690,98,4,Very good quality.,2026-06-02
+691,3,4,Great product and fast delivery.,2026-07-16
+692,28,2,Quality was disappointing.,2026-03-23
+693,60,3,Product is okay.,2026-02-27
+694,75,5,Really happy with my purchase.,2026-04-20
+695,34,5,Highly recommended.,2026-05-04
+696,18,4,Really happy with my purchase.,2026-07-05
+697,17,4,Very good quality.,2026-04-04
+698,36,4,Excellent product.,2026-02-22
+699,50,5,Very good quality.,2026-05-12
+700,94,5,Really happy with my purchase.,2026-05-17
+701,50,5,Great product and fast delivery.,2026-02-15
+702,26,4,Excellent product.,2026-08-01
+703,14,4,Excellent product.,2026-06-08
+704,80,5,Really happy with my purchase.,2026-05-08
+705,67,3,It is fine for the price.,2026-08-08
+706,1,3,Product is okay.,2026-06-26
+707,27,5,Very good quality.,2026-03-09
+708,9,4,Very good quality.,2026-04-21
+709,64,1,Quality was disappointing.,2026-05-25
+710,99,5,Excellent product.,2026-04-17
+711,16,5,Really happy with my purchase.,2026-04-22
+712,17,5,Very good quality.,2026-07-22
+713,54,5,Great product and fast delivery.,2026-06-13
+714,85,4,Great product and fast delivery.,2026-07-07
+715,61,4,Great product and fast delivery.,2026-05-01
+716,83,3,Product is okay.,2026-02-23
+717,80,5,Really happy with my purchase.,2026-06-20
+718,74,5,Excellent product.,2026-05-28
+719,61,5,Really happy with my purchase.,2026-05-08
+720,65,5,Excellent product.,2026-08-06
+721,78,2,Not satisfied with the purchase.,2026-05-22
+722,16,5,Great product and fast delivery.,2026-04-22
+723,24,5,Great product and fast delivery.,2026-05-29
+724,92,4,Excellent product.,2026-07-31
+725,8,3,Nothing special.,2026-04-16
+726,28,5,Very good quality.,2026-07-15
+727,27,4,Highly recommended.,2026-04-02
+728,52,3,It is fine for the price.,2026-04-20
+729,82,5,Really happy with my purchase.,2026-06-20
+730,26,4,Highly recommended.,2026-05-01
+731,84,4,Excellent product.,2026-04-04
+732,16,5,Excellent product.,2026-02-28
+733,64,5,Excellent product.,2026-07-20
+734,97,5,Highly recommended.,2026-04-27
+735,98,5,Really happy with my purchase.,2026-07-25
+736,87,5,Highly recommended.,2026-07-25
+737,4,4,Excellent product.,2026-02-16
+738,7,3,It is fine for the price.,2026-07-12
+739,11,4,Highly recommended.,2026-02-24
+740,73,5,Highly recommended.,2026-03-26
+741,51,3,Nothing special.,2026-04-13
+742,9,4,Highly recommended.,2026-05-30
+743,12,4,Excellent product.,2026-04-09
+744,45,4,Great product and fast delivery.,2026-04-10
+745,49,4,Really happy with my purchase.,2026-04-14
+746,81,1,Quality was disappointing.,2026-05-21
+747,80,5,Excellent product.,2026-03-19
+748,73,5,Highly recommended.,2026-06-04
+749,83,4,Very good quality.,2026-04-27
+750,84,5,Great product and fast delivery.,2026-03-04
+751,40,5,Highly recommended.,2026-07-08
+752,13,5,Very good quality.,2026-05-19
+753,79,5,Highly recommended.,2026-05-02
+754,86,5,Really happy with my purchase.,2026-07-20
+755,3,4,Really happy with my purchase.,2026-02-20
+756,35,4,Highly recommended.,2026-04-25
+757,27,3,It is fine for the price.,2026-07-19
+758,60,5,Really happy with my purchase.,2026-06-02
+759,84,5,Highly recommended.,2026-07-27
+760,13,5,Excellent product.,2026-06-04
+761,50,2,I expected better.,2026-07-30
+762,1,1,Quality was disappointing.,2026-03-28
+763,87,5,Great product and fast delivery.,2026-03-20
+764,39,4,Really happy with my purchase.,2026-03-05
+765,5,1,Not satisfied with the purchase.,2026-03-25
+766,94,5,Very good quality.,2026-04-07
+767,40,4,Excellent product.,2026-07-18
+768,95,4,Great product and fast delivery.,2026-03-29
+769,72,3,Nothing special.,2026-03-31
+770,86,4,Excellent product.,2026-07-07
+771,93,4,Highly recommended.,2026-08-09
+772,80,5,Highly recommended.,2026-02-28
+773,36,5,Highly recommended.,2026-06-23
+774,97,5,Excellent product.,2026-06-07
+775,35,5,Excellent product.,2026-05-09
+776,21,5,Very good quality.,2026-05-04
+777,97,5,Really happy with my purchase.,2026-04-09
+778,27,5,Highly recommended.,2026-06-11
+779,67,2,Not satisfied with the purchase.,2026-03-23
+780,22,5,Very good quality.,2026-05-15
+781,45,5,Really happy with my purchase.,2026-06-12
+782,58,4,Really happy with my purchase.,2026-06-23
+783,79,5,Very good quality.,2026-05-09
+784,53,5,Very good quality.,2026-08-02
+785,90,5,Highly recommended.,2026-06-30
+786,85,4,Really happy with my purchase.,2026-06-20
+787,36,5,Excellent product.,2026-05-03
+788,27,5,Really happy with my purchase.,2026-05-18
+789,68,4,Very good quality.,2026-08-01
+790,10,5,Excellent product.,2026-02-12
+791,32,5,Highly recommended.,2026-02-23
+792,61,5,Highly recommended.,2026-06-10
+793,11,4,Great product and fast delivery.,2026-05-22
+794,10,4,Really happy with my purchase.,2026-02-24
+795,100,4,Excellent product.,2026-07-14
+796,6,2,Not as expected.,2026-06-23
+797,68,5,Highly recommended.,2026-04-03
+798,25,5,Great product and fast delivery.,2026-04-25
+799,7,4,Really happy with my purchase.,2026-04-30
+800,95,5,Highly recommended.,2026-03-12
+801,20,4,Excellent product.,2026-03-25
+802,70,5,Really happy with my purchase.,2026-04-02
+803,30,5,Excellent product.,2026-06-18
+804,41,5,Excellent product.,2026-04-28
+805,48,5,Very good quality.,2026-05-13
+806,84,5,Excellent product.,2026-03-27
+807,29,5,Highly recommended.,2026-03-30
+808,4,4,Very good quality.,2026-07-07
+809,28,4,Excellent product.,2026-04-06
+810,3,4,Excellent product.,2026-03-10
+811,74,4,Really happy with my purchase.,2026-06-13
+812,68,5,Great product and fast delivery.,2026-04-14
+813,79,4,Great product and fast delivery.,2026-04-15
+814,87,5,Really happy with my purchase.,2026-05-16
+815,35,4,Highly recommended.,2026-05-23
+816,46,5,Really happy with my purchase.,2026-07-25
+817,93,3,Average quality.,2026-03-27
+818,96,5,Really happy with my purchase.,2026-05-22
+819,56,5,Very good quality.,2026-03-09
+820,55,4,Highly recommended.,2026-07-03
+821,44,5,Really happy with my purchase.,2026-04-18
+822,27,4,Excellent product.,2026-07-05
+823,46,1,Quality was disappointing.,2026-06-22
+824,84,4,Great product and fast delivery.,2026-05-03
+825,86,5,Highly recommended.,2026-07-29
+826,90,4,Very good quality.,2026-06-20
+827,88,5,Excellent product.,2026-05-24
+828,91,3,Nothing special.,2026-05-05
+829,39,4,Great product and fast delivery.,2026-02-17
+830,46,3,Nothing special.,2026-05-16
+831,54,5,Really happy with my purchase.,2026-06-30
+832,49,5,Highly recommended.,2026-04-15
+833,67,5,Very good quality.,2026-03-26
+834,50,4,Really happy with my purchase.,2026-07-14
+835,85,5,Really happy with my purchase.,2026-04-06
+836,27,5,Very good quality.,2026-07-18
+837,83,5,Very good quality.,2026-03-14
+838,95,4,Very good quality.,2026-02-14
+839,85,2,Quality was disappointing.,2026-05-31
+840,53,5,Very good quality.,2026-04-06
+841,38,5,Great product and fast delivery.,2026-07-07
+842,36,4,Highly recommended.,2026-04-27
+843,80,5,Really happy with my purchase.,2026-03-01
+844,54,5,Really happy with my purchase.,2026-04-30
+845,51,5,Excellent product.,2026-04-09
+846,90,5,Excellent product.,2026-04-04
+847,43,4,Very good quality.,2026-04-17
+848,10,3,It is fine for the price.,2026-06-01
+849,24,4,Really happy with my purchase.,2026-05-08
+850,97,4,Very good quality.,2026-06-20
+851,4,5,Really happy with my purchase.,2026-04-23
+852,79,4,Excellent product.,2026-08-04
+853,97,4,Excellent product.,2026-02-27
+854,84,2,Product quality has declined.,2026-05-28
+855,59,4,Great product and fast delivery.,2026-04-23
+856,14,3,It is fine for the price.,2026-06-08
+857,48,5,Very good quality.,2026-07-13
+858,43,5,Excellent product.,2026-07-26
+859,59,4,Highly recommended.,2026-02-16
+860,54,5,Highly recommended.,2026-06-20
+861,4,5,Very good quality.,2026-03-07
+862,24,4,Excellent product.,2026-04-03
+863,95,1,Not as expected.,2026-03-28
+864,76,5,Excellent product.,2026-05-08
+865,19,3,Nothing special.,2026-03-27
+866,91,4,Excellent product.,2026-07-04
+867,71,5,Highly recommended.,2026-07-23
+868,44,4,Excellent product.,2026-07-07
+869,54,5,Great product and fast delivery.,2026-04-01
+870,71,5,Very good quality.,2026-06-26
+871,71,5,Excellent product.,2026-05-21
+872,76,5,Really happy with my purchase.,2026-02-15
+873,71,5,Excellent product.,2026-05-23
+874,78,5,Very good quality.,2026-02-24
+875,20,5,Very good quality.,2026-05-10
+876,18,5,Highly recommended.,2026-05-19
+877,86,5,Excellent product.,2026-05-20
+878,56,5,Great product and fast delivery.,2026-05-17
+879,81,5,Excellent product.,2026-03-15
+880,60,3,It is fine for the price.,2026-06-10
+881,79,5,Really happy with my purchase.,2026-05-05
+882,11,5,Really happy with my purchase.,2026-02-13
+883,60,4,Excellent product.,2026-03-14
+884,48,5,Very good quality.,2026-02-18
+885,100,4,Great product and fast delivery.,2026-06-21
+886,29,5,Really happy with my purchase.,2026-05-27
+887,4,4,Really happy with my purchase.,2026-04-22
+888,40,5,Highly recommended.,2026-04-19
+889,11,3,Average quality.,2026-05-16
+890,85,5,Really happy with my purchase.,2026-07-23
+891,82,5,Very good quality.,2026-07-30
+892,62,5,Great product and fast delivery.,2026-07-27
+893,49,5,Very good quality.,2026-03-06
+894,77,4,Great product and fast delivery.,2026-03-22
+895,37,4,Highly recommended.,2026-05-20
+896,24,4,Highly recommended.,2026-04-22
+897,34,5,Really happy with my purchase.,2026-06-30
+898,14,5,Really happy with my purchase.,2026-08-04
+899,44,3,Nothing special.,2026-06-15
+900,35,4,Great product and fast delivery.,2026-03-20
+901,11,5,Great product and fast delivery.,2026-03-27
+902,3,4,Very good quality.,2026-04-21
+903,67,5,Very good quality.,2026-04-10
+904,40,5,Really happy with my purchase.,2026-05-31
+905,25,4,Great product and fast delivery.,2026-05-16
+906,100,5,Very good quality.,2026-03-09
+907,27,5,Highly recommended.,2026-06-14
+908,82,4,Highly recommended.,2026-03-13
+909,33,4,Excellent product.,2026-07-20
+910,2,4,Very good quality.,2026-07-05
+911,33,4,Highly recommended.,2026-06-25
+912,36,4,Highly recommended.,2026-03-06
+913,56,5,Very good quality.,2026-04-24
+914,65,4,Very good quality.,2026-07-03
+915,66,5,Very good quality.,2026-04-12
+916,89,2,Product quality has declined.,2026-04-26
+917,73,5,Great product and fast delivery.,2026-06-25
+918,90,5,Excellent product.,2026-06-24
+919,15,5,Very good quality.,2026-04-07
+920,96,5,Highly recommended.,2026-06-08
+921,29,5,Highly recommended.,2026-07-15
+922,50,2,Not satisfied with the purchase.,2026-05-29
+923,93,1,I expected better.,2026-06-26
+924,5,4,Really happy with my purchase.,2026-02-21
+925,28,4,Highly recommended.,2026-04-03
+926,14,4,Excellent product.,2026-07-27
+927,14,5,Highly recommended.,2026-06-04
+928,55,5,Very good quality.,2026-08-02
+929,53,5,Great product and fast delivery.,2026-04-14
+930,74,1,Not satisfied with the purchase.,2026-07-04
+931,47,5,Great product and fast delivery.,2026-06-25
+932,42,4,Excellent product.,2026-02-22
+933,16,5,Really happy with my purchase.,2026-03-28
+934,62,4,Excellent product.,2026-04-27
+935,20,3,Average quality.,2026-05-14
+936,66,5,Great product and fast delivery.,2026-05-26
+937,42,5,Great product and fast delivery.,2026-03-30
+938,87,5,Excellent product.,2026-04-21
+939,93,4,Great product and fast delivery.,2026-07-11
+940,68,3,Product is okay.,2026-07-03
+941,48,4,Great product and fast delivery.,2026-07-28
+942,47,5,Great product and fast delivery.,2026-07-20
+943,67,4,Highly recommended.,2026-06-20
+944,48,1,Not as expected.,2026-07-08
+945,32,4,Excellent product.,2026-03-15
+946,3,5,Very good quality.,2026-06-06
+947,20,2,Not satisfied with the purchase.,2026-03-16
+948,24,4,Excellent product.,2026-05-22
+949,41,5,Excellent product.,2026-07-25
+950,33,5,Highly recommended.,2026-04-03
+951,84,5,Excellent product.,2026-05-24
+952,66,2,Not as expected.,2026-04-27
+953,4,5,Very good quality.,2026-05-28
+954,83,4,Very good quality.,2026-07-30
+955,55,2,Not satisfied with the purchase.,2026-06-28
+956,98,1,Not as expected.,2026-06-26
+957,15,4,Really happy with my purchase.,2026-02-15
+958,78,5,Great product and fast delivery.,2026-06-09
+959,81,5,Excellent product.,2026-07-03
+960,89,3,It is fine for the price.,2026-04-25
+961,13,3,Nothing special.,2026-04-20
+962,73,5,Excellent product.,2026-07-22
+963,76,5,Really happy with my purchase.,2026-07-10
+964,86,5,Great product and fast delivery.,2026-07-15
+965,54,5,Really happy with my purchase.,2026-05-20
+966,42,4,Really happy with my purchase.,2026-02-25
+967,8,5,Really happy with my purchase.,2026-02-18
+968,63,4,Great product and fast delivery.,2026-03-07
+969,43,5,Very good quality.,2026-04-23
+970,68,4,Really happy with my purchase.,2026-08-05
+971,85,5,Excellent product.,2026-07-05
+972,75,5,Very good quality.,2026-07-12
+973,4,5,Really happy with my purchase.,2026-02-19
+974,60,3,Product is okay.,2026-03-16
+975,77,2,Not satisfied with the purchase.,2026-02-21
+976,87,3,Average quality.,2026-03-18
+977,62,5,Really happy with my purchase.,2026-03-13
+978,12,5,Great product and fast delivery.,2026-04-29
+979,66,5,Highly recommended.,2026-06-17
+980,27,5,Excellent product.,2026-05-31
+981,90,5,Really happy with my purchase.,2026-04-28
+982,78,5,Excellent product.,2026-05-09
+983,53,5,Great product and fast delivery.,2026-02-12
+984,53,5,Really happy with my purchase.,2026-06-30
+985,39,5,Great product and fast delivery.,2026-04-03
+986,70,5,Excellent product.,2026-04-06
+987,87,4,Really happy with my purchase.,2026-05-19
+988,49,4,Excellent product.,2026-05-01
+989,50,5,Really happy with my purchase.,2026-05-14
+990,29,5,Very good quality.,2026-06-04
+991,64,5,Really happy with my purchase.,2026-05-08
+992,61,4,Excellent product.,2026-06-06
+993,75,4,Highly recommended.,2026-05-21
+994,1,5,Really happy with my purchase.,2026-06-30
+995,48,4,Very good quality.,2026-07-12
+996,98,5,Really happy with my purchase.,2026-02-17
+997,6,3,It is fine for the price.,2026-05-23
+998,9,4,Very good quality.,2026-03-16
+999,44,5,Great product and fast delivery.,2026-04-18
+1000,86,5,Excellent product.,2026-07-07
+1001,47,5,Great product and fast delivery.,2026-02-12
+1002,47,4,Highly recommended.,2026-06-16
+1003,96,5,Really happy with my purchase.,2026-06-14
+1004,69,4,Really happy with my purchase.,2026-05-15
+1005,50,5,Really happy with my purchase.,2026-06-23
+1006,52,5,Very good quality.,2026-03-11
+1007,50,4,Really happy with my purchase.,2026-03-18
+1008,54,4,Highly recommended.,2026-03-31
+1009,98,5,Excellent product.,2026-04-18
+1010,33,5,Really happy with my purchase.,2026-02-25
+1011,57,5,Excellent product.,2026-04-19
+1012,24,3,It is fine for the price.,2026-02-23
+1013,40,5,Really happy with my purchase.,2026-04-19
+1014,91,5,Highly recommended.,2026-08-02
+1015,53,4,Great product and fast delivery.,2026-05-11
+1016,7,5,Highly recommended.,2026-07-20
+1017,87,4,Really happy with my purchase.,2026-05-05
+1018,26,4,Highly recommended.,2026-03-17
+1019,45,5,Really happy with my purchase.,2026-06-12
+1020,92,3,It is fine for the price.,2026-04-19
+1021,33,4,Excellent product.,2026-07-15
+1022,72,5,Highly recommended.,2026-04-13
+1023,43,5,Excellent product.,2026-05-21
+1024,9,3,Average quality.,2026-06-27
+1025,34,4,Great product and fast delivery.,2026-04-01
+1026,1,5,Very good quality.,2026-07-16
+1027,86,5,Really happy with my purchase.,2026-02-19
+1028,31,2,I expected better.,2026-03-18
+1029,4,5,Excellent product.,2026-05-29
+1030,21,4,Great product and fast delivery.,2026-05-12
+1031,64,5,Very good quality.,2026-03-13
+1032,34,5,Excellent product.,2026-03-18
+1033,9,2,I expected better.,2026-04-24
+1034,50,5,Very good quality.,2026-06-04
+1035,51,2,I expected better.,2026-05-22
+1036,99,5,Highly recommended.,2026-08-10
+1037,79,4,Great product and fast delivery.,2026-08-08
+1038,18,4,Very good quality.,2026-07-28
+1039,45,5,Really happy with my purchase.,2026-05-17
+1040,17,5,Really happy with my purchase.,2026-04-23
+1041,16,4,Excellent product.,2026-07-06
+1042,58,5,Excellent product.,2026-06-14
+1043,82,4,Great product and fast delivery.,2026-07-04
+1044,8,5,Really happy with my purchase.,2026-03-13
+1045,30,1,Quality was disappointing.,2026-02-13
+1046,30,4,Great product and fast delivery.,2026-04-20
+1047,77,5,Excellent product.,2026-07-16
+1048,22,4,Highly recommended.,2026-03-14
+1049,16,5,Highly recommended.,2026-06-09
+1050,63,5,Highly recommended.,2026-06-11
+1051,27,3,Average quality.,2026-04-21
+1052,92,5,Great product and fast delivery.,2026-06-15
+1053,6,4,Highly recommended.,2026-03-18
+1054,73,5,Very good quality.,2026-05-08
+1055,94,4,Highly recommended.,2026-04-15
+1056,20,5,Really happy with my purchase.,2026-05-24
+1057,71,5,Great product and fast delivery.,2026-06-12
+1058,84,5,Great product and fast delivery.,2026-03-31
+1059,35,5,Really happy with my purchase.,2026-07-12
+1060,15,4,Highly recommended.,2026-08-02
+1061,10,5,Excellent product.,2026-07-17
+1062,67,5,Very good quality.,2026-06-26
+1063,27,5,Highly recommended.,2026-05-13
+1064,24,5,Very good quality.,2026-04-02
+1065,45,4,Excellent product.,2026-03-04
+1066,94,4,Great product and fast delivery.,2026-07-06
+1067,19,5,Excellent product.,2026-08-08
+1068,36,3,Product is okay.,2026-05-30
+1069,63,4,Excellent product.,2026-06-24
+1070,97,5,Very good quality.,2026-04-23
+1071,49,4,Excellent product.,2026-08-08
+1072,69,2,Quality was disappointing.,2026-07-11
+1073,99,5,Great product and fast delivery.,2026-03-12
+1074,98,4,Really happy with my purchase.,2026-02-12
+1075,24,5,Great product and fast delivery.,2026-03-29
+1076,43,5,Excellent product.,2026-03-27
+1077,47,2,Not as expected.,2026-04-29
+1078,38,3,Average quality.,2026-02-17
+1079,35,5,Excellent product.,2026-06-29
+1080,73,5,Really happy with my purchase.,2026-02-23
+1081,33,5,Excellent product.,2026-06-08
+1082,76,4,Excellent product.,2026-04-12
+1083,31,2,I expected better.,2026-05-31
+1084,52,2,Product quality has declined.,2026-03-22
+1085,97,5,Highly recommended.,2026-07-09
+1086,18,4,Really happy with my purchase.,2026-03-25
+1087,98,4,Excellent product.,2026-02-14
+1088,24,4,Really happy with my purchase.,2026-02-27
+1089,20,5,Really happy with my purchase.,2026-04-20
+1090,55,5,Really happy with my purchase.,2026-04-02
+1091,4,5,Excellent product.,2026-04-12
+1092,61,5,Really happy with my purchase.,2026-07-20
+1093,40,5,Really happy with my purchase.,2026-06-26
+1094,55,4,Great product and fast delivery.,2026-07-16
+1095,69,5,Excellent product.,2026-08-08
+1096,67,5,Highly recommended.,2026-04-24
+1097,85,4,Excellent product.,2026-07-07
+1098,99,4,Very good quality.,2026-04-16
+1099,67,4,Great product and fast delivery.,2026-03-25
+1100,16,5,Very good quality.,2026-08-01
+1101,63,5,Great product and fast delivery.,2026-03-09
+1102,74,3,Average quality.,2026-05-09
+1103,57,4,Very good quality.,2026-07-14
+1104,30,5,Excellent product.,2026-08-05
+1105,5,3,Average quality.,2026-03-24
+1106,61,5,Great product and fast delivery.,2026-07-09
+1107,55,5,Highly recommended.,2026-07-27
+1108,93,5,Very good quality.,2026-03-14
+1109,2,1,I expected better.,2026-03-14
+1110,99,5,Really happy with my purchase.,2026-06-27
+1111,19,2,Product quality has declined.,2026-04-16
+1112,85,4,Highly recommended.,2026-08-04
+1113,64,4,Great product and fast delivery.,2026-03-23
+1114,68,4,Highly recommended.,2026-07-14
+1115,33,4,Great product and fast delivery.,2026-05-16
+1116,96,5,Great product and fast delivery.,2026-05-26
+1117,56,4,Excellent product.,2026-04-26
+1118,44,5,Highly recommended.,2026-08-03
+1119,33,4,Great product and fast delivery.,2026-06-14
+1120,67,5,Very good quality.,2026-02-19
+1121,7,4,Highly recommended.,2026-05-14
+1122,22,5,Highly recommended.,2026-05-17
+1123,88,5,Highly recommended.,2026-04-25
+1124,78,5,Very good quality.,2026-07-04
+1125,92,5,Highly recommended.,2026-05-26
+1126,97,5,Great product and fast delivery.,2026-02-14
+1127,56,5,Great product and fast delivery.,2026-02-16
+1128,62,5,Very good quality.,2026-03-08
+1129,72,5,Highly recommended.,2026-08-07
+1130,45,4,Excellent product.,2026-04-11
+1131,70,4,Really happy with my purchase.,2026-03-11
+1132,4,5,Really happy with my purchase.,2026-05-27
+1133,98,5,Very good quality.,2026-07-20
+1134,35,5,Very good quality.,2026-03-28
+1135,11,5,Highly recommended.,2026-04-27
+1136,75,4,Excellent product.,2026-04-18
+1137,74,4,Great product and fast delivery.,2026-07-18
+1138,64,5,Really happy with my purchase.,2026-06-12
+1139,94,5,Highly recommended.,2026-08-01
+1140,95,5,Really happy with my purchase.,2026-06-26
+1141,62,5,Great product and fast delivery.,2026-07-05
+1142,58,5,Really happy with my purchase.,2026-07-12
+1143,80,5,Excellent product.,2026-04-21
+1144,90,4,Highly recommended.,2026-03-16
+1145,78,4,Highly recommended.,2026-07-24
+1146,61,2,I expected better.,2026-03-17
+1147,31,5,Really happy with my purchase.,2026-06-01
+1148,56,5,Great product and fast delivery.,2026-05-31
+1149,24,2,Quality was disappointing.,2026-05-13
+1150,75,3,Nothing special.,2026-04-03
+1151,14,4,Very good quality.,2026-02-19
+1152,46,5,Great product and fast delivery.,2026-05-21
+1153,3,5,Great product and fast delivery.,2026-05-15
+1154,88,2,Product quality has declined.,2026-03-07
+1155,98,5,Very good quality.,2026-06-22
+1156,91,4,Excellent product.,2026-08-02
+1157,98,1,Not satisfied with the purchase.,2026-03-11
+1158,73,5,Very good quality.,2026-03-26
+1159,84,4,Very good quality.,2026-03-21
+1160,72,5,Great product and fast delivery.,2026-02-14
+1161,52,4,Highly recommended.,2026-04-29
+1162,22,4,Really happy with my purchase.,2026-03-01
+1163,77,5,Very good quality.,2026-07-06
+1164,52,3,Average quality.,2026-04-27
+1165,22,5,Very good quality.,2026-07-27
+1166,93,4,Great product and fast delivery.,2026-05-25
+1167,57,4,Highly recommended.,2026-05-28
+1168,6,4,Really happy with my purchase.,2026-07-11
+1169,36,4,Very good quality.,2026-04-28
+1170,79,5,Excellent product.,2026-04-27
+1171,93,5,Great product and fast delivery.,2026-04-09
+1172,21,4,Great product and fast delivery.,2026-05-14
+1173,31,4,Highly recommended.,2026-07-14
+1174,44,4,Excellent product.,2026-05-09
+1175,84,5,Really happy with my purchase.,2026-03-16
+1176,71,5,Excellent product.,2026-08-09
+1177,81,5,Great product and fast delivery.,2026-05-04
+1178,40,5,Very good quality.,2026-05-20
+1179,47,4,Really happy with my purchase.,2026-04-13
+1180,26,4,Excellent product.,2026-03-20
+1181,86,1,Product quality has declined.,2026-04-22
+1182,52,3,Product is okay.,2026-05-14
+1183,81,4,Very good quality.,2026-07-09
+1184,91,3,Average quality.,2026-03-18
+1185,21,4,Excellent product.,2026-05-31
+1186,98,5,Great product and fast delivery.,2026-02-24
+1187,14,2,Product quality has declined.,2026-08-05
+1188,44,4,Really happy with my purchase.,2026-04-13
+1189,55,5,Very good quality.,2026-06-10
+1190,34,5,Very good quality.,2026-08-03
+1191,52,5,Very good quality.,2026-03-21
+1192,73,5,Highly recommended.,2026-08-10
+1193,13,5,Really happy with my purchase.,2026-07-19
+1194,9,5,Highly recommended.,2026-04-03
+1195,46,5,Great product and fast delivery.,2026-03-20
+1196,34,4,Excellent product.,2026-04-02
+1197,13,5,Excellent product.,2026-02-20
+1198,17,5,Excellent product.,2026-02-26
+1199,80,5,Excellent product.,2026-07-12
+1200,91,5,Great product and fast delivery.,2026-04-20
+1201,12,5,Great product and fast delivery.,2026-02-17
+1202,91,3,Product is okay.,2026-05-04
+1203,37,2,Not as expected.,2026-04-22
+1204,70,5,Highly recommended.,2026-04-17
+1205,23,1,Not satisfied with the purchase.,2026-07-03
+1206,93,4,Very good quality.,2026-08-01
+1207,22,2,Quality was disappointing.,2026-03-31
+1208,56,5,Really happy with my purchase.,2026-06-10
+1209,8,2,Not as expected.,2026-04-21
+1210,73,4,Really happy with my purchase.,2026-07-30
+1211,15,1,Not as expected.,2026-05-31
+1212,12,5,Great product and fast delivery.,2026-08-05
+1213,45,5,Highly recommended.,2026-05-02
+1214,57,5,Highly recommended.,2026-08-03
+1215,51,3,Nothing special.,2026-03-02
+1216,11,2,I expected better.,2026-07-23
+1217,100,5,Excellent product.,2026-06-08
+1218,29,4,Very good quality.,2026-06-01
+1219,13,5,Really happy with my purchase.,2026-04-19
+1220,5,4,Excellent product.,2026-08-09
+1221,69,5,Excellent product.,2026-04-22
+1222,56,5,Great product and fast delivery.,2026-02-24
+1223,66,3,Product is okay.,2026-06-21
+1224,38,4,Excellent product.,2026-02-13
+1225,27,5,Great product and fast delivery.,2026-06-07
+1226,63,5,Highly recommended.,2026-03-07
+1227,43,4,Really happy with my purchase.,2026-04-21
+1228,79,4,Very good quality.,2026-03-12
+1229,83,4,Highly recommended.,2026-05-26
+1230,68,5,Highly recommended.,2026-04-11
+1231,70,5,Excellent product.,2026-07-01
+1232,54,5,Very good quality.,2026-08-06
+1233,4,3,It is fine for the price.,2026-05-02
+1234,43,5,Great product and fast delivery.,2026-08-08
+1235,21,4,Very good quality.,2026-07-05
+1236,35,4,Very good quality.,2026-07-06
+1237,48,4,Great product and fast delivery.,2026-04-11
+1238,94,2,Not as expected.,2026-05-18
+1239,23,5,Excellent product.,2026-06-07
+1240,23,5,Very good quality.,2026-07-09
+1241,3,1,I expected better.,2026-06-06
+1242,24,5,Very good quality.,2026-05-06
+1243,22,5,Excellent product.,2026-03-30
+1244,27,4,Great product and fast delivery.,2026-07-28
+1245,12,4,Highly recommended.,2026-06-15
+1246,27,4,Great product and fast delivery.,2026-06-04
+1247,56,5,Really happy with my purchase.,2026-06-08
+1248,73,5,Great product and fast delivery.,2026-07-16
+1249,79,5,Excellent product.,2026-05-16
+1250,22,5,Very good quality.,2026-02-19
+1251,43,5,Highly recommended.,2026-07-15
+1252,68,5,Really happy with my purchase.,2026-04-24
+1253,86,5,Excellent product.,2026-05-03
+1254,39,4,Highly recommended.,2026-04-09
+1255,1,4,Great product and fast delivery.,2026-05-28
+1256,30,5,Great product and fast delivery.,2026-06-21
+1257,10,5,Very good quality.,2026-03-29
+1258,67,3,It is fine for the price.,2026-06-09
+1259,23,4,Highly recommended.,2026-08-01
+1260,67,5,Really happy with my purchase.,2026-07-02
+1261,60,4,Great product and fast delivery.,2026-05-10
+1262,78,3,Average quality.,2026-07-27
+1263,58,5,Highly recommended.,2026-03-19
+1264,65,5,Excellent product.,2026-06-01
+1265,26,4,Excellent product.,2026-08-10
+1266,100,5,Very good quality.,2026-03-02
+1267,8,5,Excellent product.,2026-05-12
+1268,50,4,Highly recommended.,2026-05-22
+1269,70,1,I expected better.,2026-06-28
+1270,18,5,Really happy with my purchase.,2026-07-25
+1271,22,4,Really happy with my purchase.,2026-07-19
+1272,67,4,Excellent product.,2026-05-11
+1273,81,3,Nothing special.,2026-05-08
+1274,57,5,Really happy with my purchase.,2026-03-03
+1275,53,5,Great product and fast delivery.,2026-06-11
+1276,20,5,Very good quality.,2026-03-13
+1277,33,5,Excellent product.,2026-03-15
+1278,43,4,Excellent product.,2026-06-24
+1279,13,4,Great product and fast delivery.,2026-03-30
+1280,55,5,Really happy with my purchase.,2026-07-10
+1281,95,5,Great product and fast delivery.,2026-02-16
+1282,44,5,Great product and fast delivery.,2026-07-18
+1283,31,5,Highly recommended.,2026-04-27
+1284,37,5,Really happy with my purchase.,2026-03-10
+1285,37,5,Really happy with my purchase.,2026-07-31
+1286,100,4,Great product and fast delivery.,2026-06-13
+1287,95,3,It is fine for the price.,2026-03-02
+1288,48,5,Great product and fast delivery.,2026-04-18
+1289,54,4,Very good quality.,2026-03-03
+1290,13,5,Very good quality.,2026-06-20
+1291,91,5,Excellent product.,2026-04-05
+1292,43,5,Really happy with my purchase.,2026-08-01
+1293,7,4,Highly recommended.,2026-05-11
+1294,15,3,Nothing special.,2026-02-12
+1295,64,5,Really happy with my purchase.,2026-04-29
+1296,97,5,Very good quality.,2026-03-12
+1297,87,5,Great product and fast delivery.,2026-05-18
+1298,92,5,Excellent product.,2026-04-15
+1299,23,5,Great product and fast delivery.,2026-06-21
+1300,87,4,Great product and fast delivery.,2026-04-20
+1301,86,4,Highly recommended.,2026-03-20
+1302,56,5,Highly recommended.,2026-07-05
+1303,18,5,Really happy with my purchase.,2026-04-23
+1304,59,4,Really happy with my purchase.,2026-03-31
+1305,42,5,Highly recommended.,2026-07-07
+1306,17,4,Excellent product.,2026-06-27
+1307,36,2,Product quality has declined.,2026-03-20
+1308,53,4,Very good quality.,2026-02-26
+1309,37,1,Not satisfied with the purchase.,2026-05-01
+1310,35,4,Great product and fast delivery.,2026-02-24
+1311,4,5,Great product and fast delivery.,2026-05-04
+1312,30,5,Very good quality.,2026-02-26
+1313,34,2,Not satisfied with the purchase.,2026-02-23
+1314,52,4,Highly recommended.,2026-05-23
+1315,29,3,Nothing special.,2026-07-14
+1316,3,5,Excellent product.,2026-03-05
+1317,31,4,Very good quality.,2026-03-14
+1318,12,4,Highly recommended.,2026-03-10
+1319,72,5,Excellent product.,2026-07-03
+1320,85,4,Really happy with my purchase.,2026-05-20
+1321,96,4,Great product and fast delivery.,2026-03-11
+1322,20,5,Highly recommended.,2026-07-22
+1323,63,1,Not satisfied with the purchase.,2026-04-21
+1324,9,4,Very good quality.,2026-06-25
+1325,23,4,Really happy with my purchase.,2026-04-14
+1326,12,4,Highly recommended.,2026-06-28
+1327,24,5,Great product and fast delivery.,2026-04-21
+1328,3,3,Product is okay.,2026-07-30
+1329,63,5,Really happy with my purchase.,2026-06-22
+1330,2,4,Highly recommended.,2026-05-12
+1331,80,4,Excellent product.,2026-06-12
+1332,73,5,Highly recommended.,2026-05-21
+1333,42,3,Average quality.,2026-07-17
+1334,56,2,Not as expected.,2026-03-08
+1335,29,3,Product is okay.,2026-06-16
+1336,81,1,Not as expected.,2026-03-27
+1337,37,5,Highly recommended.,2026-08-08
+1338,15,5,Very good quality.,2026-04-29
+1339,52,5,Very good quality.,2026-07-13
+1340,98,4,Excellent product.,2026-03-05
+1341,72,4,Really happy with my purchase.,2026-06-03
+1342,80,5,Excellent product.,2026-02-13
+1343,19,5,Excellent product.,2026-02-13
+1344,14,4,Really happy with my purchase.,2026-07-18
+1345,59,4,Very good quality.,2026-05-12
+1346,27,5,Really happy with my purchase.,2026-05-31
+1347,88,4,Really happy with my purchase.,2026-05-29
+1348,9,5,Great product and fast delivery.,2026-03-30
+1349,61,5,Highly recommended.,2026-05-12
+1350,96,5,Great product and fast delivery.,2026-02-17
+1351,58,5,Excellent product.,2026-06-26
+1352,28,4,Highly recommended.,2026-06-14
+1353,97,1,Quality was disappointing.,2026-04-13
+1354,87,5,Excellent product.,2026-05-30
+1355,48,5,Highly recommended.,2026-08-01
+1356,80,5,Really happy with my purchase.,2026-04-23
+1357,52,5,Very good quality.,2026-07-04
+1358,83,5,Excellent product.,2026-03-31
+1359,96,4,Really happy with my purchase.,2026-06-07
+1360,55,4,Excellent product.,2026-05-15
+1361,72,5,Highly recommended.,2026-03-06
+1362,77,5,Great product and fast delivery.,2026-05-27
+1363,36,4,Great product and fast delivery.,2026-02-22
+1364,20,4,Very good quality.,2026-07-11
+1365,47,5,Highly recommended.,2026-05-20
+1366,65,5,Excellent product.,2026-03-02
+1367,9,5,Really happy with my purchase.,2026-04-30
+1368,59,4,Really happy with my purchase.,2026-04-27
+1369,66,5,Highly recommended.,2026-05-21
+1370,16,5,Highly recommended.,2026-08-02
+1371,66,4,Great product and fast delivery.,2026-04-25
+1372,89,5,Great product and fast delivery.,2026-08-08
+1373,99,1,Not as expected.,2026-04-12
+1374,61,5,Highly recommended.,2026-06-14
+1375,28,4,Excellent product.,2026-03-05
+1376,57,3,Nothing special.,2026-04-25
+1377,36,4,Very good quality.,2026-04-15
+1378,55,4,Really happy with my purchase.,2026-07-16
+1379,63,5,Really happy with my purchase.,2026-05-15
+1380,11,3,Nothing special.,2026-03-01
+1381,92,5,Excellent product.,2026-05-11
+1382,78,4,Highly recommended.,2026-07-14
+1383,24,5,Very good quality.,2026-03-01
+1384,67,5,Great product and fast delivery.,2026-04-21
+1385,23,5,Highly recommended.,2026-02-21
+1386,25,4,Really happy with my purchase.,2026-04-08
+1387,61,5,Very good quality.,2026-04-15
+1388,80,3,It is fine for the price.,2026-07-28
+1389,87,5,Great product and fast delivery.,2026-06-02
+1390,9,5,Great product and fast delivery.,2026-04-23
+1391,68,4,Really happy with my purchase.,2026-06-14
+1392,40,5,Really happy with my purchase.,2026-02-22
+1393,4,5,Very good quality.,2026-02-27
+1394,65,5,Really happy with my purchase.,2026-03-11
+1395,34,2,Not satisfied with the purchase.,2026-05-29
+1396,36,4,Excellent product.,2026-03-30
+1397,40,5,Great product and fast delivery.,2026-06-30
+1398,22,5,Highly recommended.,2026-05-05
+1399,99,4,Very good quality.,2026-02-22
+1400,60,5,Great product and fast delivery.,2026-04-30
+1401,81,3,It is fine for the price.,2026-06-19
+1402,82,3,It is fine for the price.,2026-06-10
+1403,36,5,Highly recommended.,2026-04-20
+1404,59,4,Very good quality.,2026-06-03
+1405,51,3,Product is okay.,2026-06-09
+1406,52,3,Nothing special.,2026-02-15
+1407,22,5,Really happy with my purchase.,2026-08-05
+1408,87,4,Great product and fast delivery.,2026-04-18
+1409,76,5,Highly recommended.,2026-03-02
+1410,13,3,Average quality.,2026-04-21
+1411,58,5,Really happy with my purchase.,2026-07-19
+1412,16,4,Highly recommended.,2026-05-12
+1413,31,5,Highly recommended.,2026-03-04
+1414,80,5,Very good quality.,2026-04-17
+1415,5,5,Great product and fast delivery.,2026-03-19
+1416,7,4,Really happy with my purchase.,2026-07-11
+1417,82,4,Excellent product.,2026-06-26
+1418,16,5,Very good quality.,2026-05-26
+1419,62,5,Very good quality.,2026-03-02
+1420,86,4,Really happy with my purchase.,2026-04-05
+1421,37,2,I expected better.,2026-03-26
+1422,12,3,It is fine for the price.,2026-05-17
+1423,82,5,Highly recommended.,2026-02-27
+1424,19,5,Highly recommended.,2026-03-01
+1425,40,2,Not as expected.,2026-02-18
+1426,93,5,Highly recommended.,2026-07-22
+1427,26,3,Nothing special.,2026-08-03
+1428,71,4,Really happy with my purchase.,2026-07-15
+1429,58,3,It is fine for the price.,2026-04-16
+1430,77,4,Great product and fast delivery.,2026-02-12
+1431,74,5,Highly recommended.,2026-06-07
+1432,69,1,Quality was disappointing.,2026-02-19
+1433,9,5,Very good quality.,2026-04-04
+1434,6,4,Really happy with my purchase.,2026-02-15
+1435,23,4,Excellent product.,2026-03-06
+1436,8,5,Great product and fast delivery.,2026-07-11
+1437,84,4,Really happy with my purchase.,2026-02-25
+1438,16,5,Excellent product.,2026-02-17
+1439,41,5,Highly recommended.,2026-03-27
+1440,53,5,Excellent product.,2026-07-13
+1441,48,3,Nothing special.,2026-05-06
+1442,27,5,Really happy with my purchase.,2026-07-07
+1443,45,5,Highly recommended.,2026-05-30
+1444,77,5,Great product and fast delivery.,2026-07-09
+1445,35,3,Nothing special.,2026-04-10
+1446,14,5,Really happy with my purchase.,2026-02-24
+1447,32,4,Really happy with my purchase.,2026-02-27
+1448,53,4,Very good quality.,2026-04-21
+1449,71,5,Very good quality.,2026-07-09
+1450,88,3,It is fine for the price.,2026-03-31
+1451,100,5,Really happy with my purchase.,2026-06-15
+1452,17,5,Highly recommended.,2026-05-05
+1453,9,5,Great product and fast delivery.,2026-04-29
+1454,5,4,Great product and fast delivery.,2026-02-16
+1455,95,5,Very good quality.,2026-03-14
+1456,81,2,Product quality has declined.,2026-03-26
+1457,49,5,Highly recommended.,2026-06-09
+1458,55,5,Really happy with my purchase.,2026-03-13
+1459,60,5,Great product and fast delivery.,2026-04-27
+1460,87,4,Great product and fast delivery.,2026-02-20
+1461,91,4,Very good quality.,2026-06-21
+1462,52,5,Highly recommended.,2026-07-22
+1463,78,4,Great product and fast delivery.,2026-06-14
+1464,92,5,Highly recommended.,2026-03-04
+1465,96,5,Great product and fast delivery.,2026-04-20
+1466,57,5,Really happy with my purchase.,2026-06-23
+1467,17,4,Excellent product.,2026-06-30
+1468,13,5,Highly recommended.,2026-04-24
+1469,17,4,Very good quality.,2026-07-19
+1470,86,4,Excellent product.,2026-05-13
+1471,77,3,Product is okay.,2026-08-02
+1472,10,4,Very good quality.,2026-03-10
+1473,38,5,Really happy with my purchase.,2026-06-04
+1474,89,3,It is fine for the price.,2026-05-08
+1475,15,4,Very good quality.,2026-04-16
+1476,3,5,Great product and fast delivery.,2026-07-23
+1477,28,5,Great product and fast delivery.,2026-07-03
+1478,77,5,Very good quality.,2026-06-11
+1479,51,4,Very good quality.,2026-05-28
+1480,65,4,Great product and fast delivery.,2026-06-05
+1481,98,4,Excellent product.,2026-02-23
+1482,13,5,Very good quality.,2026-05-25
+1483,55,5,Excellent product.,2026-06-01
+1484,73,1,Product quality has declined.,2026-07-23
+1485,55,4,Excellent product.,2026-07-22
+1486,46,2,Not satisfied with the purchase.,2026-07-06
+1487,59,3,Average quality.,2026-04-16
+1488,16,5,Highly recommended.,2026-07-29
+1489,99,3,It is fine for the price.,2026-03-26
+1490,94,4,Really happy with my purchase.,2026-02-23
+1491,62,5,Really happy with my purchase.,2026-08-04
+1492,86,5,Very good quality.,2026-03-07
+1493,39,4,Great product and fast delivery.,2026-06-27
+1494,43,3,Nothing special.,2026-03-23
+1495,15,5,Very good quality.,2026-04-30
+1496,30,5,Really happy with my purchase.,2026-03-13
+1497,46,5,Highly recommended.,2026-07-27
+1498,25,4,Really happy with my purchase.,2026-08-01
+1499,89,5,Very good quality.,2026-08-06
+1500,15,5,Excellent product.,2026-07-13
