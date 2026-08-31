@@ -54,8 +54,7 @@ def _get_salla_token() -> str | None:
     1. Current in-memory OAuth token.
     2. Persisted token from SQLite token store.
 
-    This is important for production because the FastAPI
-    process can restart and lose in-memory variables.
+    Returns None when no Salla store is connected.
     """
 
     # First try the current process token.
@@ -88,7 +87,6 @@ def _json_records(df: pd.DataFrame) -> list[dict]:
     x = df.copy()
 
     for column in x.columns:
-
         if pd.api.types.is_datetime64_any_dtype(
             x[column]
         ):
@@ -332,17 +330,14 @@ def get_dashboard(
 ):
 
     # --------------------------------------------------------
-    # Get Salla token
+    # Determine data mode
     # --------------------------------------------------------
 
     access_token = _get_salla_token()
 
-    if not access_token:
-
-        raise HTTPException(
-            status_code=401,
-            detail="Salla store is not connected.",
-        )
+    # If no Salla connection exists, automatically use
+    # demo data instead of returning HTTP 401.
+    demo_mode = not bool(access_token)
 
     # --------------------------------------------------------
     # Scenario
@@ -374,11 +369,24 @@ def get_dashboard(
             repr(exc),
         )
 
+        # If a connected Salla store fails, return
+        # a meaningful API error instead of silently
+        # hiding a real integration problem.
+        if not demo_mode:
+            raise HTTPException(
+                status_code=502,
+                detail=(
+                    "Unable to load merchant "
+                    "data from Salla."
+                ),
+            )
+
+        # Demo mode should also fail loudly if the
+        # demo dataset itself cannot be generated.
         raise HTTPException(
-            status_code=502,
+            status_code=500,
             detail=(
-                "Unable to load merchant "
-                "data from Salla."
+                "Unable to load demo merchant data."
             ),
         )
 
@@ -421,7 +429,10 @@ def get_dashboard(
         features["scenario"] = (
             features["demo_scenario"]
             .fillna("healthy")
-            .replace("", "healthy")
+            .replace(
+                "",
+                "healthy",
+            )
         )
 
     else:
@@ -728,6 +739,24 @@ def get_dashboard(
 
         "success": True,
 
+        # Explicitly tell the frontend/recruiter
+        # whether this is real Salla data or demo data.
+        "connection": {
+            "connected": not demo_mode,
+            "mode": (
+                "demo"
+                if demo_mode
+                else "salla"
+            ),
+            "message": (
+                "Demo environment using "
+                "sample merchant data."
+                if demo_mode
+                else
+                "Connected to Salla merchant store."
+            ),
+        },
+
         "summary": {
 
             "total_products": int(
@@ -882,7 +911,11 @@ def get_dashboard(
 
         "data_sources": {
 
-            "products": "salla",
+            "products": (
+                "demo"
+                if demo_mode
+                else "salla"
+            ),
 
             "real_orders": int(
                 len(
@@ -902,7 +935,11 @@ def get_dashboard(
 
             "history_days": 180,
 
-            "mode": "demo",
+            "mode": (
+                "demo"
+                if demo_mode
+                else "salla"
+            ),
         },
     }
 

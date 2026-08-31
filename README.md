@@ -112,7 +112,7 @@ The system follows a simple pipeline:
                 └─────────────────┘
 
 
-What the Copilot Detects
+# What the Copilot Detects
 
 The system is designed to cover multiple merchant situations rather than assuming every store is healthy.
 
