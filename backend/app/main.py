@@ -1,3 +1,5 @@
+import os
+
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
@@ -24,19 +26,24 @@ app = FastAPI(
 # CORS
 # -----------------------------------------------------
 
-import os
-
 frontend_url = os.getenv(
     "FRONTEND_URL",
-    "http://localhost:3000",
+    "https://salla-merchant-copilot.vercel.app",
 )
+
+allowed_origins = [
+    frontend_url,
+    "https://salla-merchant-copilot.vercel.app",
+    "http://localhost:3000",
+]
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=[
-        frontend_url,
-        "http://localhost:3000",
-    ],
+    allow_origins=allowed_origins,
+    allow_origin_regex=(
+        r"https://salla-merchant-copilot-[a-z0-9]+-"
+        r"amanhasankms-projects\.vercel\.app"
+    ),
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
