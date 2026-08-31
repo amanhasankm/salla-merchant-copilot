@@ -369,26 +369,28 @@ def _build_demo_inventory(
 # ============================================================
 
 def build_merchant_demo_data(
-    access_token: str,
+    access_token: str | None = None,
     max_pages: int = 20,
     per_page: int = 50,
     synthetic_days: int = 180,
 ) -> dict[str, pd.DataFrame]:
 
     """
-    Build the complete Ibrahim Al Qurashi demo dataset.
+    Build the complete merchant demo dataset.
 
-    Real Salla:
-        - product IDs
-        - SKUs
-        - existing product information
+    Connected mode:
+        - Uses Salla product IDs/SKUs/product information
+        - Fetches available Salla orders
+        - Adds synthetic historical demand
+        - Generates demo inventory
 
-    Synthetic:
-        - historical demand
-        - additional order history
-        - demo inventory
+    Public demo mode:
+        - Does NOT require a Salla access token
+        - Uses the built-in demo catalogue
+        - Generates synthetic historical demand
+        - Generates demo inventory
 
-    Synthetic data is never written to Salla.
+    Synthetic data is never written back to Salla.
     """
 
     print(
@@ -396,37 +398,104 @@ def build_merchant_demo_data(
     )
 
     # ========================================================
-    # 1. FETCH SALLA DATA
+    # 1. LOAD BASE DATA
     # ========================================================
 
-    salla_data = build_salla_ml_data(
-        access_token=access_token,
-        max_pages=max_pages,
-        per_page=per_page,
-    )
+    if access_token:
+        # ----------------------------------------------------
+        # CONNECTED SALLA MODE
+        # ----------------------------------------------------
 
-    products = salla_data[
-        "products"
-    ].copy()
+        print(
+            "Salla access token found."
+        )
 
-    real_orders = salla_data[
-        "orders"
-    ].copy()
+        print(
+            "Fetching Salla products..."
+        )
 
-    real_order_items = salla_data[
-        "order_items"
-    ].copy()
+        salla_data = build_salla_ml_data(
+            access_token=access_token,
+            max_pages=max_pages,
+            per_page=per_page,
+        )
+
+        products = salla_data[
+            "products"
+        ].copy()
+
+        real_orders = salla_data[
+            "orders"
+        ].copy()
+
+        real_order_items = salla_data[
+            "order_items"
+        ].copy()
+
+        # Apply the demo presentation layer while
+        # preserving the connected Salla IDs/SKUs.
+        products = _apply_demo_catalogue(
+            products
+        )
+
+        mode = "salla"
+
+    else:
+        # ----------------------------------------------------
+        # PUBLIC DEMO MODE
+        # ----------------------------------------------------
+
+        print(
+            "No Salla access token found."
+        )
+
+        print(
+            "Running public demo mode..."
+        )
+
+        # Create a completely synthetic product catalogue.
+        products = pd.DataFrame(
+            DEMO_PRODUCTS
+        ).copy()
+
+        # Give demo products stable IDs/SKUs so the
+        # rest of the analytics pipeline can operate
+        # exactly like connected mode.
+        products["product_id"] = [
+            1000000001 + i
+            for i in range(len(products))
+        ]
+
+        products["sku"] = [
+            f"DEMO-{i + 1:04d}"
+            for i in range(len(products))
+        ]
+
+        products["status"] = "sale"
+
+        products["is_available"] = True
+
+        # Keep the expected column ordering.
+        products = products[
+            [
+                "product_id",
+                "name",
+                "category",
+                "price",
+                "sku",
+                "status",
+                "is_available",
+            ]
+        ]
+
+        real_orders = pd.DataFrame()
+
+        real_order_items = pd.DataFrame()
+
+        mode = "demo"
 
     # ========================================================
-    # 2. APPLY DEMO CATALOGUE
-    # ========================================================
-
-    products = _apply_demo_catalogue(
-        products
-    )
-
-    # ========================================================
-    # 3. GENERATE HISTORICAL SALES
+    # 2. GENERATE HISTORICAL SALES
     # ========================================================
 
     print(
@@ -444,7 +513,7 @@ def build_merchant_demo_data(
     )
 
     # ========================================================
-    # 4. SOURCE LABELS
+    # 3. SOURCE LABELS
     # ========================================================
 
     if not real_orders.empty:
@@ -480,7 +549,7 @@ def build_merchant_demo_data(
         )
 
     # ========================================================
-    # 5. COMBINE ORDERS
+    # 4. COMBINE ORDERS
     # ========================================================
 
     orders = pd.concat(
@@ -500,7 +569,7 @@ def build_merchant_demo_data(
     )
 
     # ========================================================
-    # 6. NORMALIZE DATES
+    # 5. NORMALIZE DATES
     # ========================================================
 
     if not orders.empty:
@@ -530,7 +599,7 @@ def build_merchant_demo_data(
         )
 
     # ========================================================
-    # 7. DEMO INVENTORY
+    # 6. DEMO INVENTORY
     # ========================================================
 
     print(
@@ -547,13 +616,18 @@ def build_merchant_demo_data(
     )
 
     # ========================================================
-    # 8. SUMMARY
+    # 7. SUMMARY
     # ========================================================
 
     print()
     print("=" * 55)
     print("IBRAHIM AL QURASHI DEMO DATA")
     print("=" * 55)
+
+    print(
+        "Mode:",
+        mode,
+    )
 
     print(
         "Products:",
@@ -603,4 +677,6 @@ def build_merchant_demo_data(
 
         "synthetic_orders": synthetic_orders,
         "synthetic_order_items": synthetic_order_items,
+
+        "mode": mode,
     }
