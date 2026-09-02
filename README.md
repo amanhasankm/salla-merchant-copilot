@@ -111,6 +111,9 @@ The system follows a simple pipeline:
                 │  do today?"     │
                 └─────────────────┘
 
+SNAPSHOTS:
+<img width="1440" height="775" alt="Screenshot 2026-09-02 at 2 02 48 PM" src="https://github.com/user-attachments/assets/3a44562c-349d-4c3c-9ed8-476173c72dd8" />
+
 
 # What the Copilot Detects
 
