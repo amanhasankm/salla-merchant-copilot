@@ -35,7 +35,8 @@
 
 *Detect strong sellers, demand spikes, demand decline, and slow-moving products.*
 
-![Uploading Screenshot 2026-09-02 at 2.03.08 PM.png…]()
+<img width="1440" height="778" alt="Screenshot 2026-09-02 at 2 03 08 PM" src="https://github.com/user-attachments/assets/b03446a9-f5a8-4bbf-82ee-cf59212d0700" />
+
 
 
 ---
